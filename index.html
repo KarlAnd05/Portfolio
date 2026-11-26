@@ -3,334 +3,492 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Karl Andraos, software developer</title>
-  <meta name="description" content="Karl Andraos is a software developer in Mansourieh, Lebanon: C#, ASP.NET and SQL Server at work, React and local AI in his own projects.">
-  <meta name="theme-color" content="#F3F2EC">
-  <meta property="og:title" content="Karl Andraos, software developer">
-  <meta property="og:description" content="C#, ASP.NET and SQL Server at work. React and local AI in everything else. Mansourieh, Lebanon.">
+  <title>Karl Andraos, full-stack .NET developer</title>
+  <meta name="description" content="Karl Andraos is a full-stack .NET developer in Mansourieh, Lebanon: C#, ASP.NET and SQL Server every day at Brain SARL, React and TypeScript on the products he builds end to end.">
+  <meta name="author" content="Karl Andraos">
+  <meta name="theme-color" content="#1F4FA3">
+  <meta property="og:title" content="Karl Andraos, full-stack .NET developer">
+  <meta property="og:description" content="C#, ASP.NET and SQL Server at Brain SARL. React and TypeScript on his own products. Mansourieh, Lebanon.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://karland05.github.io/assets/img/og.jpg">
+  <meta property="og:url" content="https://karland05.github.io/Portfolio/">
+  <meta property="og:image" content="https://karland05.github.io/Portfolio/assets/img/og.jpg">
+  <link rel="canonical" href="https://karland05.github.io/Portfolio/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/barlow-condensed-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/barlow-400-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/noto-kufi-arabic-700-plates.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+  <svg class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="m3.5 6.5 8.5 6.5 8.5-6.5"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4.5 20 6 15.6A8 8 0 1 1 9 18.8z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.5 3.5h3l1.6 4.4-2.2 1.4a11 11 0 0 0 5.8 5.8l1.4-2.2 4.4 1.6v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path class="fill" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path class="fill" d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.1c0-1.22-.02-2.78-1.7-2.78-1.7 0-1.96 1.33-1.96 2.7V21h-4z"/></symbol>
+  </svg>
+
   <a class="skip" href="#work">Skip to the work</a>
 
-  <header class="bar wrap">
-    <a class="wordmark" href="#top" aria-label="Karl Andraos, back to top">Karl Andraos</a>
-    <nav aria-label="Sections">
-      <ul>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#route">Route</a></li>
-        <li><a href="#toolkit">Toolkit</a></li>
-        <li><a href="#scouts">Scouts</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-    <a class="bar-cv" href="assets/Karl-Andraos-CV.pdf" download>Download CV</a>
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="top">
+    <div class="wrap nav__inner">
+      <a class="nav__home" href="#top" aria-label="Karl Andraos, back to top"><span class="roundel">KA</span></a>
+      <nav aria-label="Sections">
+        <ul class="nav__plates">
+          <li><a class="plate plate--white tab" href="#work"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">أعمال</span><span class="tab__en">Work</span></a></li>
+          <li><a class="plate plate--white tab" href="#experience"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">خبرة</span><span class="tab__en">Experience</span></a></li>
+          <li><a class="plate plate--white tab" href="#stack"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">أدوات</span><span class="tab__en">Stack</span></a></li>
+          <li><a class="plate plate--white tab" href="#contact"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">تواصل</span><span class="tab__en">Contact</span></a></li>
+          <li class="nav__cv"><a class="plate tab tab--cv" href="assets/Karl-Andraos-CV.pdf" download><span class="tab__en">Download CV</span><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="top">
-    <!-- Hero -->
+  <main id="main">
+
+    <!-- ============ HERO: name plate + register ============ -->
     <section class="hero wrap" aria-labelledby="name">
-      <div class="hero-text">
-        <h1 id="name" class="xl reveal">Karl<br>Andraos</h1>
-        <p class="lede reveal">Software developer in Mansourieh, Lebanon. C#, ASP.NET and SQL Server at work; React and local AI in everything else I build.</p>
-        <div class="hero-actions reveal">
-          <a class="btn" href="mailto:karl.andraos05@gmail.com?subject=Hello%20Karl&amp;body=Hi%20Karl%2C%0A%0A">Email Karl</a>
-          <ul class="quiet-links">
-            <li><a href="https://github.com/KarlAnd05" rel="me">GitHub</a></li>
-            <li><a href="https://www.linkedin.com/in/karl-andraos/" rel="me">LinkedIn</a></li>
-            <li><a href="assets/Karl-Andraos-CV.pdf" download>CV (PDF)</a></li>
-          </ul>
+        <div class="plate nameplate screws">
+          <h1 id="name" class="nameplate__name">
+            <span class="nameplate__ar" lang="ar" dir="rtl">كارل أندراوس</span>
+            <span class="nameplate__en">Karl Andraos</span>
+          </h1>
+          <div class="nameplate__foot">
+            <span class="roundel roundel--white" aria-hidden="true"><span lang="ar" dir="rtl">المتن</span></span>
+            <p class="nameplate__where"><span class="nameplate__town">Mansourieh · Metn</span>Every job so far within 5&nbsp;km of here, each one a layer further up the stack.</p>
+          </div>
         </div>
-        <p class="hero-note reveal">Open to full-time roles in Lebanon, on-site or hybrid, and remote.</p>
+
+        <div class="plate plate--white subplate">
+          <p class="subplate__title">Full-stack .NET developer</p>
+          <p class="subplate__text">C#, ASP.NET and SQL Server every day at Brain SARL. React and TypeScript on the products I build end to end.</p>
+        </div>
+
+      <aside class="plate plate--white register" aria-labelledby="register-title">
+        <div class="register__head">
+          <img class="register__portrait" src="assets/img/karl-portrait.webp" width="900" height="940" alt="Karl Andraos in a blue shirt.">
+          <h2 id="register-title" class="register__title"><span class="tab__en">Register</span><span class="ar" lang="ar" dir="rtl" aria-hidden="true">السجل</span></h2>
+        </div>
+        <dl class="register__rows">
+          <div><dt>Now</dt><dd><strong>Software developer, Brain SARL</strong>, Jdeideh. Full-time since July 2025.</dd></div>
+          <div><dt>Daily</dt><dd>C# · ASP.NET · .NET · SQL Server · stored procedures · RDLC reports</dd></div>
+          <div><dt>Web</dt><dd>React · TypeScript · Node.js · Express · PostgreSQL</dd></div>
+          <div><dt>Studied</dt><dd>BSc Computer Science and Business, USJ, 2023–2026</dd></div>
+          <div><dt>Proof</dt><dd>Gold, Kanz AI Hackathon 2026</dd></div>
+          <div><dt>Open to</dt><dd>Full-time roles in Lebanon, on-site or hybrid, and remote</dd></div>
+        </dl>
+      </aside>
+
+      <div class="actions" aria-label="Get in touch" role="group">
+        <a class="plate action action--main" id="hero-email" href="mailto:karl.andraos05@gmail.com?subject=Hello%20Karl"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg>Email Karl</a>
+        <a class="plate plate--white action" href="https://wa.me/96170285456" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg>WhatsApp</a>
+        <a class="plate plate--white action" href="assets/Karl-Andraos-CV.pdf" download><svg class="i" aria-hidden="true"><use href="#i-down"/></svg>CV</a>
       </div>
-      <figure class="hero-portrait">
-        <img src="assets/img/karl-portrait.webp" width="900" height="940" alt="Karl Andraos, smiling, in a blue shirt." fetchpriority="high">
-      </figure>
     </section>
 
-    <!-- Work -->
-    <section id="work" class="work" aria-labelledby="work-title">
-      <div class="wrap work-head">
-        <h2 id="work-title" class="l reveal">Things I've built</h2>
-        <p class="statement reveal">Four projects, from a coach that runs on a local LLM to a taco shop's cash register.</p>
+    <!-- ============ WORK ============ -->
+    <section class="section wrap" id="work" aria-labelledby="work-title">
+      <div class="section__head">
+        <h2 id="work-title" class="plate sign screws"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">أعمال</span><span class="sign__en">Work</span></h2>
+        <p class="section__intro">Five things I've built, starting with the .NET work I do for a living.</p>
       </div>
 
+      <!-- Brain SARL -->
+      <article class="project" aria-labelledby="brain-title">
+        <div class="project__text">
+          <h3 id="brain-title" class="project__title">Sales analytics web app</h3>
+          <dl class="record">
+            <div><dt>For</dt><dd>Brain SARL, Jdeideh. Internship, May to July 2025</dd></div>
+            <div><dt>Stack</dt><dd>C# · .NET · SQL Server · dashboards · PDF export</dd></div>
+            <div><dt>Code</dt><dd>Company work, so no screenshots or repository</dd></div>
+          </dl>
+          <p class="project__lead">As an intern I designed and built a sales analytics web app end to end. Since July 2025 I've worked at Brain full-time on the company's Windows application in C# and ASP.NET: SQL queries and stored procedures, database restores in SSMS, the APIs the application runs on, and helping users get the most out of it.</p>
+        </div>
+        <div class="project__media">
+          <p class="steps__label" id="brain-steps">How the sales figures reach the screen</p>
+          <ol class="steps" aria-labelledby="brain-steps">
+            <li><span class="steps__n">1</span><strong>SQL Server</strong><span>Optimised queries gather the sales data.</span></li>
+            <li><span class="steps__n">2</span><strong>.NET back end</strong><span>Serves the figures to the web app.</span></li>
+            <li><span class="steps__n">3</span><strong>Dashboards</strong><span>Show the sales statistics.</span></li>
+            <li><span class="steps__n">4</span><strong>PDF export</strong><span>Turns a dashboard into a document.</span></li>
+          </ol>
+        </div>
+      </article>
+
       <!-- Ask Dr. Scott -->
-      <article class="project scott field-ink" aria-labelledby="scott-title">
-        <div class="wrap scott-grid">
-          <div class="scott-text">
-            <h3 id="scott-title" class="m reveal">Ask Dr. Scott</h3>
-            <p class="reveal">An AI mental-wellness assistant, built with a classmate as our final-year project at USJ. People chat with a coach, take short check-ins such as an anxiety assessment, and admins look after it all from a dashboard.</p>
-            <p class="reveal"><strong>How a message gets answered</strong></p>
-            <ol class="pipeline reveal">
-              <li>A trained intent model works out what the person is asking for.</li>
-              <li>A RAG index pulls the right passages from a curated wellness knowledge base.</li>
-              <li>Gemma 3 writes the reply, running locally through Ollama, so conversations stay on our own server.</li>
-              <li>Safety detection flags crisis language for an admin to review.</li>
-            </ol>
-            <p class="meta reveal">React web and mobile front ends, a .NET API, PostgreSQL, and a Python AI service.</p>
-            <ul class="quiet-links reveal">
-              <li><a href="https://github.com/KarlAnd05/Ask-Dr.-Scott-Web-App">Web app code</a></li>
-              <li><a href="https://github.com/KarlAnd05/ai-service">AI service code</a></li>
-            </ul>
-          </div>
-          <figure class="shot scott-chat reveal">
-            <img src="assets/img/scott-chat.webp" width="1800" height="822" loading="lazy" alt="Ask Dr. Scott web chat: a conversation with the general support coach, with past conversations listed on the left.">
+      <article class="project" aria-labelledby="scott-title">
+        <div class="project__text">
+          <h3 id="scott-title" class="project__title">Ask Dr. Scott</h3>
+          <dl class="record">
+            <div><dt>For</dt><dd>Final-year project at USJ, built with a classmate</dd></div>
+            <div><dt>Stack</dt><dd>.NET API · PostgreSQL · React web and mobile · Python AI service</dd></div>
+            <div><dt>Code</dt><dd><a href="https://github.com/KarlAnd05/Ask-Dr.-Scott-Web-App" target="_blank" rel="noopener">Web app</a> · <a href="https://github.com/KarlAnd05/ai-service" target="_blank" rel="noopener">AI service</a></dd></div>
+          </dl>
+          <p class="project__lead">An AI mental-wellness assistant. People chat with a coach and take short check-ins such as an anxiety assessment; admins look after it all from a dashboard.</p>
+          <p class="steps__label" id="scott-steps">How a message gets answered</p>
+          <ol class="steps steps--list" aria-labelledby="scott-steps">
+            <li><span class="steps__n">1</span><span>A trained intent model works out what the person is asking for.</span></li>
+            <li><span class="steps__n">2</span><span>A RAG index pulls the right passages from a curated wellness knowledge base.</span></li>
+            <li><span class="steps__n">3</span><span>Gemma 3 writes the reply, running locally through Ollama, so conversations stay on our own server.</span></li>
+            <li><span class="steps__n">4</span><span>Safety detection flags crisis language for an admin to review.</span></li>
+          </ol>
+        </div>
+        <div class="project__media gallery">
+          <figure class="shot shot--wide">
+            <a href="assets/img/scott-chat.webp" aria-label="Open the Ask Dr. Scott web chat screenshot at full size"><img src="assets/img/scott-chat.webp" width="1800" height="822" loading="lazy" alt="Ask Dr. Scott web chat: a conversation with the general support coach, with past conversations listed on the left."></a>
             <figcaption>The web chat, talking to the general support coach.</figcaption>
           </figure>
-          <figure class="shot scott-phone reveal">
-            <img src="assets/img/scott-mobile-quiz.webp" width="517" height="865" loading="lazy" alt="Ask Dr. Scott mobile app: question one of five in the anxiety assessment.">
+          <figure class="shot shot--phone">
+            <a href="assets/img/scott-mobile-quiz.webp" aria-label="Open the mobile check-in screenshot at full size"><img src="assets/img/scott-mobile-quiz.webp" width="517" height="865" loading="lazy" alt="Ask Dr. Scott mobile app: question one of five in the anxiety assessment."></a>
             <figcaption>The anxiety check-in on mobile.</figcaption>
           </figure>
-          <figure class="shot scott-admin reveal">
-            <img src="assets/img/scott-admin.webp" width="1800" height="871" loading="lazy" alt="Ask Dr. Scott admin dashboard with conversation counts and a recent-activity feed.">
+          <figure class="shot shot--side">
+            <a href="assets/img/scott-admin.webp" aria-label="Open the admin dashboard screenshot at full size"><img src="assets/img/scott-admin.webp" width="1800" height="871" loading="lazy" alt="Ask Dr. Scott admin dashboard with conversation counts and a recent-activity feed."></a>
             <figcaption>The admin dashboard: conversations, activity and safety reviews.</figcaption>
           </figure>
         </div>
       </article>
 
-      <!-- Hockey-Red -->
-      <article class="project hockey wrap" aria-labelledby="hockey-title">
-        <figure class="shot hockey-hero reveal">
-          <img src="assets/img/hockey-home.webp" width="1800" height="840" loading="lazy" alt="Lebanese Ice Hockey Federation home page: Montreal Challengers Series, over a photo of the team celebrating.">
-        </figure>
-        <div class="hockey-grid">
-          <div>
-            <h3 id="hockey-title" class="m reveal">Lebanese Ice Hockey Federation</h3>
-            <p class="reveal">A website, team shop and admin area for Lebanon's national ice hockey federation, whose players and fans are split between Lebanon and Canada.</p>
-            <ul class="quiet-links reveal"><li><a href="https://github.com/KarlAnd05/Hockey-Red">Code on GitHub</a></li></ul>
-          </div>
-          <ul class="ticks reveal">
+      <!-- Lebanese Ice Hockey Federation -->
+      <article class="project" aria-labelledby="hockey-title">
+        <div class="project__text">
+          <h3 id="hockey-title" class="project__title">Lebanese Ice Hockey Federation</h3>
+          <dl class="record">
+            <div><dt>For</dt><dd>Lebanon's national ice hockey federation, with players and fans in Lebanon and Canada</dd></div>
+            <div><dt>Stack</dt><dd>Node.js · Express 5 · SQLite · Stripe</dd></div>
+            <div><dt>Code</dt><dd><a href="https://github.com/KarlAnd05/Hockey-Red" target="_blank" rel="noopener">Hockey-Red on GitHub</a></dd></div>
+          </dl>
+          <p class="project__lead">A website, team shop and admin area.</p>
+          <ul class="points">
             <li>Shop with a cart and discount codes</li>
             <li>Stripe Checkout, or Interac e-Transfer when Stripe is off</li>
-            <li>One-time and monthly donations</li>
-            <li>PDF invoices and order emails</li>
-            <li>Admin area for orders, page text and accounts</li>
+            <li>One-time and monthly donations, PDF invoices and order emails</li>
             <li>Privacy policy written for Quebec's Law 25 and PIPEDA</li>
             <li>Checked against WCAG 2.1 AA</li>
           </ul>
-          <figure class="shot hockey-shop reveal">
-            <img src="assets/img/hockey-shop.webp" width="1800" height="837" loading="lazy" alt="The federation's team shop, Wear the Cedars, with jerseys and filters.">
-            <figcaption>The team shop. Node.js, Express 5, SQLite, Stripe.</figcaption>
+        </div>
+        <div class="project__media gallery gallery--two">
+          <figure class="shot">
+            <a href="assets/img/hockey-home.webp" aria-label="Open the federation home page screenshot at full size"><img src="assets/img/hockey-home.webp" width="1800" height="840" loading="lazy" alt="Lebanese Ice Hockey Federation home page: Montreal Challengers Series, over a photo of the team celebrating."></a>
+            <figcaption>The home page.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/img/hockey-shop.webp" aria-label="Open the team shop screenshot at full size"><img src="assets/img/hockey-shop.webp" width="1800" height="837" loading="lazy" alt="The federation's team shop, Wear the Cedars, with jerseys and filters."></a>
+            <figcaption>The team shop, Wear the Cedars.</figcaption>
           </figure>
         </div>
       </article>
 
       <!-- Papa's Mia Tacos -->
-      <article class="project papa wrap" aria-labelledby="papa-title">
-        <div class="papa-text">
-          <h3 id="papa-title" class="m reveal">Papa's Mia Tacos</h3>
-          <p class="reveal">Online ordering for a Mexican street-food restaurant in Lebanon, and the staff side behind it: a cashier POS, table reservations, customer records and feedback.</p>
-          <p class="reveal">The starter data alone is a small restaurant: 40 dishes, 12 tables and 145 weekly reservation slots.</p>
-          <p class="meta reveal">React, Vite, TypeScript, Express, PostgreSQL and Drizzle ORM.</p>
-          <ul class="quiet-links reveal"><li><a href="https://github.com/KarlAnd05/Papa-s-Mia-Taco">Code on GitHub</a></li></ul>
-          <div class="papa-phones">
-            <figure class="shot reveal">
-              <img src="assets/img/papa-home-mobile.webp" width="780" height="1688" loading="lazy" alt="Papa's Mia Tacos home page on a phone: Authentic Mexican Street Food, with Order online and Book a table buttons.">
-            </figure>
-            <figure class="shot reveal">
-              <img src="assets/img/papa-reserve-mobile.webp" width="780" height="1688" loading="lazy" alt="Booking a table on a phone: choose the number of guests, then a date.">
-            </figure>
-          </div>
+      <article class="project" aria-labelledby="papa-title">
+        <div class="project__text">
+          <h3 id="papa-title" class="project__title">Papa's Mia Tacos</h3>
+          <dl class="record">
+            <div><dt>For</dt><dd>A Mexican street-food restaurant in Lebanon</dd></div>
+            <div><dt>Stack</dt><dd>React · Vite · TypeScript · Express · PostgreSQL · Drizzle ORM</dd></div>
+            <div><dt>Code</dt><dd><a href="https://github.com/KarlAnd05/Papa-s-Mia-Taco" target="_blank" rel="noopener">Papa-s-Mia-Taco on GitHub</a></dd></div>
+          </dl>
+          <p class="project__lead">Online ordering, and the staff side behind it: a cashier POS, table reservations, customer records and feedback. The starter data alone is a small restaurant: 40 dishes, 12 tables and 145 weekly reservation slots.</p>
         </div>
-        <figure class="shot papa-desktop reveal">
-          <img src="assets/img/papa-home.webp" width="1440" height="900" loading="lazy" alt="Papa's Mia Tacos home page on desktop, over a table of tacos, nachos and drinks.">
-          <figcaption>Home, ordering and booking, on desktop and phone.</figcaption>
-        </figure>
+        <div class="project__media gallery gallery--phones">
+          <figure class="shot shot--wide">
+            <a href="assets/img/papa-home.webp" aria-label="Open the restaurant home page screenshot at full size"><img src="assets/img/papa-home.webp" width="1440" height="900" loading="lazy" alt="Papa's Mia Tacos home page on desktop, over a table of tacos, nachos and drinks."></a>
+            <figcaption>Home on desktop.</figcaption>
+          </figure>
+          <figure class="shot shot--phone">
+            <a href="assets/img/papa-home-mobile.webp" aria-label="Open the phone home page screenshot at full size"><img src="assets/img/papa-home-mobile.webp" width="780" height="1688" loading="lazy" alt="Papa's Mia Tacos home page on a phone: Authentic Mexican Street Food, with Order online and Book a table buttons."></a>
+            <figcaption>Home on a phone.</figcaption>
+          </figure>
+          <figure class="shot shot--phone">
+            <a href="assets/img/papa-reserve-mobile.webp" aria-label="Open the table booking screenshot at full size"><img src="assets/img/papa-reserve-mobile.webp" width="780" height="1688" loading="lazy" alt="Booking a table on a phone: choose the number of guests, then a date."></a>
+            <figcaption>Booking a table.</figcaption>
+          </figure>
+        </div>
       </article>
 
-      <!-- BEL Labtronic -->
-      <article class="project bel" aria-labelledby="bel-title">
-        <div class="wrap bel-grid">
-          <figure class="shot bel-home reveal">
-            <img src="assets/img/bel-home.webp" width="1425" height="900" loading="lazy" alt="BEL Labtronic Store home page: Precision Equipment for Science Education, with a search bar.">
+      <!-- BEL Labtronic Store -->
+      <article class="project" aria-labelledby="bel-title">
+        <div class="project__text">
+          <h3 id="bel-title" class="project__title">BEL Labtronic Store</h3>
+          <dl class="record">
+            <div><dt>For</dt><dd>BEL, a scientific and lab equipment supplier a few streets from home</dd></div>
+            <div><dt>Stack</dt><dd>TypeScript · JavaScript · HTML · CSS · SQL</dd></div>
+            <div><dt>Code</dt><dd>Not public</dd></div>
+          </dl>
+          <p class="project__lead">An online catalogue and shop. Anyone can browse; ordering needs an account; admins manage products, categories, users and orders. I knew the building before I built the store: I spent 2021 to 2024 at BEL Lab Experts, keeping its networks, servers and hardware running.</p>
+          <figure class="belmap">
+            <img src="assets/img/bel-map.webp" width="437" height="399" loading="lazy" alt="BEL's hand-drawn map: from the Mkalles roundabout up through Mansourieh to Bedran Street, with the route in yellow.">
+            <figcaption>BEL's own hand-drawn map to the shop.</figcaption>
           </figure>
-          <div class="bel-text">
-            <h3 id="bel-title" class="m reveal">BEL Labtronic Store</h3>
-            <p class="reveal">An online catalogue and shop for BEL, a scientific and laboratory equipment supplier a few streets from home in Mansourieh. Anyone can browse; ordering needs an account; admins manage products, categories, users and orders.</p>
-            <p class="reveal">I knew the building before I built the store: I spent 2021 to 2024 at BEL Lab Experts, keeping its networks, servers and hardware running.</p>
-            <p class="meta reveal">TypeScript, JavaScript, HTML, CSS and SQL.</p>
-            <figure class="bel-map reveal">
-              <img src="assets/img/bel-map.webp" width="437" height="399" loading="lazy" alt="BEL's hand-drawn map: from the Mkalles roundabout up through Mansourieh to Bedran Street, with the route in yellow.">
-              <figcaption>BEL's own hand-drawn map to the shop. This site's route map is drawn after it.</figcaption>
-            </figure>
-          </div>
-          <figure class="shot bel-catalog reveal">
-            <img src="assets/img/bel-catalog.webp" width="1425" height="1000" loading="lazy" alt="BEL product catalogue with category filters and microscope listings.">
-            <figcaption>The catalogue, with filters by category, stock and price.</figcaption>
+        </div>
+        <div class="project__media gallery gallery--two">
+          <figure class="shot">
+            <a href="assets/img/bel-home.webp" aria-label="Open the store home page screenshot at full size"><img src="assets/img/bel-home.webp" width="1425" height="900" loading="lazy" alt="BEL Labtronic Store home page: Precision Equipment for Science Education, with a search bar."></a>
+            <figcaption>The store's home page.</figcaption>
+          </figure>
+          <figure class="shot">
+            <a href="assets/img/bel-catalog.webp" aria-label="Open the catalogue screenshot at full size"><img src="assets/img/bel-catalog.webp" width="1425" height="1000" loading="lazy" alt="BEL product catalogue with category filters and microscope listings; several products show No image placeholders."></a>
+            <figcaption>The catalogue running on its starter data, so some products still show "No image" and one category is empty.</figcaption>
           </figure>
         </div>
       </article>
     </section>
 
-    <!-- Route -->
-    <section id="route" class="route" aria-labelledby="route-title">
-      <div class="wrap route-head">
-        <h2 id="route-title" class="l reveal">Every job, within 5&nbsp;km of home</h2>
-        <p class="statement reveal">Mansourieh, Dekwaneh, Jdeideh: three towns in the Metn, and each one taught me a different layer of the stack.</p>
-      </div>
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section section--band" id="experience" aria-labelledby="experience-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="experience-title" class="plate sign screws"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">خبرة</span><span class="sign__en">Experience</span></h2>
+          <p class="section__intro">Three jobs in three towns of the Metn, each one a layer further up the stack: hardware, then databases, then software in production.</p>
+        </div>
 
-      <div class="wrap route-grid">
-        <div class="map" data-map>
-          <svg class="map-svg" viewBox="120 40 840 960" role="img" aria-labelledby="map-label">
-            <title id="map-label">Map of the Metn showing Mansourieh, Dekwaneh and Jdeideh, joined by a yellow route.</title>
-            <g class="roads"><path class="river" d="M205 44L218 0M114 351L127 295L130 253L138 218M97 624L102 576L100 557L71 498M502 905L497 899L484 866L488 837L480 826L467 826L460 830L450 858L447 860L440 858L430 849L394 838L391 832L390 791L388 788L365 776L360 770L347 762L303 751L252 741L244 742L196 754L186 753L177 747L174 744L169 731L171 703L168 695L164 692L151 689L113 685L103 680L99 668L100 650L97 624M74 457L93 421L107 379L114 351M71 498L67 482L68 475L74 457M160 173L176 143L181 128M181 128L205 44M218 0L220 -21L249 -54L263 -59M835 190L822 186L806 185L765 169L740 142L672 116L646 97M138 218L160 173M614 44L609 34M609 34L606 26L588 7M646 97L634 84L614 44M826 1134L820 1119L810 1107L799 1098L785 1093L769 1096L728 1116L714 1117L711 1110L713 1085L711 1070L706 1061L699 1055L684 1061L673 1061L629 1052L608 1042L598 1040L585 1043L549 1061L540 1063L530 1060L523 1050L516 1034L501 1015L497 973L492 947L502 910L502 905"/>
+        <div class="route">
+          <ol class="stations">
+            <li class="station" data-stop="0">
+              <span class="station__n" aria-hidden="true">01</span>
+              <div class="station__body">
+                <h3 class="station__org">BEL Lab Experts</h3>
+                <dl class="record">
+                  <div><dt>Where</dt><dd>Mansourieh, home</dd></div>
+                  <div><dt>Role</dt><dd>Part-time, summers 2021 to 2024</dd></div>
+                  <div><dt>Layer</dt><dd>Networks, servers, computer hardware and electrical systems</dd></div>
+                </dl>
+                <p>Maintained the networks, hardware, servers and electrical systems. The layer under all the others, learned by hand.</p>
+              </div>
+            </li>
+            <li class="station" data-stop="1">
+              <span class="station__n" aria-hidden="true">02</span>
+              <div class="station__body">
+                <h3 class="station__org">CCSS</h3>
+                <dl class="record">
+                  <div><dt>Where</dt><dd>Dekwaneh, 3.6&nbsp;km from home</dd></div>
+                  <div><dt>Role</dt><dd>Intern, June to August 2024</dd></div>
+                  <div><dt>Layer</dt><dd>SQL databases and a .NET back end</dd></div>
+                </dl>
+                <p>Computer and Communications Services and Solutions. Developed a blood bank database in SQL with SQL Server Management Studio, and built a full-stack desktop and web application with an HTML and CSS front end and a .NET back end.</p>
+              </div>
+            </li>
+            <li class="station is-current" data-stop="2">
+              <span class="station__n" aria-hidden="true">03</span>
+              <div class="station__body">
+                <h3 class="station__org">Brain SARL</h3>
+                <dl class="record">
+                  <div><dt>Where</dt><dd>Jdeideh, 4.3&nbsp;km from home</dd></div>
+                  <div><dt>Role</dt><dd>Software developer, full-time, July 2025 to now. Intern, May to July 2025</dd></div>
+                  <div><dt>Layer</dt><dd>C# and ASP.NET software in production</dd></div>
+                </dl>
+                <ul class="points">
+                  <li>Develop and test the company's Windows application in C# and ASP.NET, in Visual Studio.</li>
+                  <li>Write SQL queries and stored procedures, and restore databases in SSMS.</li>
+                  <li>Write the APIs the application runs on.</li>
+                  <li>Help users understand the application and get the most out of it.</li>
+                  <li>As an intern, designed and built a sales analytics web app end to end.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="station station--next" data-stop="3">
+              <span class="station__n" aria-hidden="true">04</span>
+              <div class="station__body">
+                <h3 class="station__org">Your team</h3>
+                <p>Full-time software developer roles, full-stack and .NET: on-site or hybrid in Lebanon, or remote from Mansourieh.</p>
+                <a class="plate action action--main action--inline" href="#contact">Get in touch<svg class="i" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </li>
+          </ol>
+
+          <div class="mapwrap">
+            <div class="map plate plate--white" data-map>
+              <svg class="map__svg" viewBox="120 40 840 960" role="img" aria-labelledby="map-label">
+                <title id="map-label">Map of the Metn showing Mansourieh, Dekwaneh and Jdeideh, joined by a blue route.</title>
+                <g class="map__roads" aria-hidden="true"><path class="river" d="M205 44L218 0M114 351L127 295L130 253L138 218M97 624L102 576L100 557L71 498M502 905L497 899L484 866L488 837L480 826L467 826L460 830L450 858L447 860L440 858L430 849L394 838L391 832L390 791L388 788L365 776L360 770L347 762L303 751L252 741L244 742L196 754L186 753L177 747L174 744L169 731L171 703L168 695L164 692L151 689L113 685L103 680L99 668L100 650L97 624M74 457L93 421L107 379L114 351M71 498L67 482L68 475L74 457M160 173L176 143L181 128M181 128L205 44M218 0L220 -21L249 -54L263 -59M835 190L822 186L806 185L765 169L740 142L672 116L646 97M138 218L160 173M614 44L609 34M609 34L606 26L588 7M646 97L634 84L614 44M826 1134L820 1119L810 1107L799 1098L785 1093L769 1096L728 1116L714 1117L711 1110L713 1085L711 1070L706 1061L699 1055L684 1061L673 1061L629 1052L608 1042L598 1040L585 1043L549 1061L540 1063L530 1060L523 1050L516 1034L501 1015L497 973L492 947L502 910L502 905"/>
 <path class="r4" d="M936 322L935 278L930 276L927 279L918 318L914 322L910 316L905 270L915 253L924 246L946 235L948 232L946 230M1158 352L1190 363L1192 362L1192 359L1147 332L1138 328L1129 331L1117 341L1101 361L1097 361L1097 353L1123 317L1141 310L1139 305L1128 305L1110 312L1094 327L1072 337L1057 349L1052 362L1058 376L1056 381L1042 370L1018 367L1001 343L996 341L991 342L988 347L989 362L996 372L1009 384L1010 387L1008 388L984 373L965 353L943 336L936 322M12 593L13 603L6 610M397 161L415 173L434 176L436 179M560 134L504 174M286 255L281 270M159 115L173 120M390 157L386 159M18 691L-45 674L-71 669L-131 668M853 8L840 -0M-0 259L15 270L30 277L41 279L89 280M648 24L668 47L668 53M556 116L539 75M131 106L131 76M693 290L708 274M706 192L721 213L748 227L774 248L790 254L803 263L812 266M556 235L608 291L617 314M466 268L493 264L525 264M429 354L477 339M382 368L375 367M389 293L439 256M401 268L418 292L423 295L470 318L491 318M609 122L614 138M608 119L609 122M541 148L533 124M158 326L156 378L142 417M164 116L159 115M171 533L161 581L164 587L172 589M171 533L184 480M609 754L663 760L698 760L723 763L729 761L730 754M779 837L775 832M659 806L611 797L605 798L589 822L590 829L599 841L598 847M598 847L592 845L556 809L540 802L535 797L533 791L535 780L550 775L550 771M550 771L521 776M282 370L338 360L338 357L331 334M173 956L171 1028L168 1037L150 1054M150 977L172 977M188 974L224 994M148 774L155 775M171 784L178 780L186 783L232 814M330 927L328 907L334 888M184 1096L187 1097L198 1090L211 1075L237 1067M267 1068L281 1056M333 1042L323 1030L292 1004M397 937L371 893L358 881M381 957L386 953M102 609L105 563L96 538M175 736L174 728L177 701L170 689L160 684L123 680L114 677M104 667L104 663M104 663L102 609M111 685L112 695L119 700L144 692L162 695L164 729M114 677L112 681M112 681L111 685M664 823L698 832L730 833L758 830L775 832M629 705L623 701L622 696L622 683L626 679L631 681L643 696L657 700L683 703L757 705L759 698L741 686L736 664L731 656L716 641L714 636M77 506L74 507M73 507L70 506M156 426L187 317L190 316L192 319M5 283L2 273L-7 262M42 23L11 21M-44 133L-39 137L14 134L22 137M101 170L96 180L87 183L65 184L31 189M126 146L147 152M131 106L126 146M25 138L33 143M61 89L59 100L71 112L89 121M139 45L110 33L72 25L42 23M142 37L183 44L189 48L195 50M116 217L117 212M95 156L91 160M102 127L109 136L113 148L112 154L101 170M99 164L99 157L95 156M287 955L289 946L281 943M291 303L263 348M695 65L688 74M186 403L195 382L202 373M202 373L207 373L219 367M281 270L272 298L261 319M344 192L350 192L352 186L389 163M248 159L269 173L284 179L310 185L342 189L344 192M380 158L245 152M301 240L283 236M349 143L347 145L314 149L305 154L269 197L240 219L225 223M259 79L367 122M520 198L520 195M526 292L526 302M753 389L756 398L754 402L724 412M581 189L586 191M651 217L636 208L612 204L600 199L587 191M708 274L720 294L737 300L745 313L757 326L764 339L766 337L766 324L773 318L799 330L825 326L824 329L811 339L805 346L804 352L808 372L798 392M156 193L157 196L154 198M152 194L156 193M155 190L156 193L159 190M159 190L161 179M152 194L143 214L136 240L130 297L105 398M331 334L282 369M92 394L80 428L58 468L57 487L66 509M670 118L646 139M539 75L608 43L612 45M841 134L827 149L821 165L813 166M979 3L1006 -3L1021 4M1011 55L987 55L980 49L980 5L976 -9M66 663L48 639L49 621L51 619M93 573L87 628L83 646L79 651L71 650M49 608L25 604L18 598M5 553L-13 500L-22 481L-34 463M-21 493L11 589M6 610L-26 613M849 259L853 269L858 270L861 267L864 256L871 244L870 227L873 223L878 223L889 232L900 236L921 236L946 230M10 366L7 371L-3 377L-19 379L-33 385L-36 389L-38 400M410 191L397 244M421 161L421 152M472 197L468 167L462 141M465 155L432 163L421 161M338 227L353 225M408 126L402 144M4 344L42 327L57 316L82 303M181 434L186 403M493 319L494 325L493 331M682 118L677 112L679 104M679 104L674 111L670 112M926 -1L939 23L943 26M82 320L75 311L82 303M238 454L240 451L262 441L268 436M436 179L437 188M546 179L523 196M664 823L655 821M775 832L759 823L719 815L701 815L664 823M791 865L785 845L779 837M791 865L794 878M583 185L614 138M646 139L628 120M878 683L926 683L967 698L980 695L1001 697L1002 698L1001 700L982 703L980 705M798 392L775 383L765 383L753 389M693 290L675 272L641 250L592 206L576 196M711 269L716 266L730 267L745 273L752 269L754 262L752 251L753 239L773 185M521 776L503 780M769 853L761 873L763 898L753 920L750 943M623 114L634 102M650 86L664 78M646 139L631 153M610 43L615 40M534 74L536 76L539 75M33 85L5 94M146 774L148 774M542 264L561 221L572 202M525 264L542 264M525 264L526 292M504 174L501 176M338 227L313 265M355 290L344 282M141 220L143 219L172 226M313 265L289 252L243 238M173 223L183 219L194 219L224 224M225 235L225 238M225 235L173 223M409 243L443 218M224 223L225 235M173 223L146 217L143 214M173 119L164 116M145 109L131 106M172 226L279 252L312 269M343 285L354 292M9 613L16 613L20 616L55 660L55 662M238 454L238 448L240 446M625 117L623 114M753 389L747 389L746 383L754 371L764 366L765 363L752 351L733 348L720 337L712 340L706 352L700 351L709 312L707 308L696 300L691 292M1046 106L1047 123L1042 127L1029 130L1024 128L1009 111L992 105L930 105L903 102L882 97L878 99L875 106L881 117M284 732L299 732L328 743L366 743L393 752M284 732L245 720M51 619L49 608M12 573L5 553M205 344L236 339L250 342L265 350M261 319L250 342M409 243L380 264M516 1024L533 1040L541 1044L562 1027M351 191L437 210M351 191L348 189L344 192M342 189L352 186M506 783L511 782L521 776M385 296L389 293M344 192L298 243M389 163L394 160M386 159L380 158M360 269L363 283L369 288M609 122L623 114M692 190L646 139M851 244L849 259M259 79L250 105L242 106M169 225L156 244L139 278M140 278L143 268L156 244L164 233L172 226M644 197L637 186L627 159M642 211L644 197M671 165L657 178M93 123L102 127M646 100L628 120M671 165L708 132M423 1088L360 1056L354 1050M260 648L272 615M260 576L263 604L265 607M230 603L265 612M11 188L29 191M31 189L11 186M283 591L290 562L298 548M283 591L278 603L274 605M159 1119L161 1107M333 1042L337 1045L348 1046M295 731L294 727L299 724M387 731L376 720M255 723L252 735M693 290L676 309L649 295L641 300L629 319L624 320L619 317M615 351L612 340L607 336L602 336M615 316L605 336M602 336L615 351M456 244L520 198M710 408L713 419L717 419L724 412M724 412L710 408M710 408L703 395L690 386L687 388L685 404L677 414L671 415L661 409M150 1054L147 1056L145 1055M144 1058L150 1054M515 987L513 1003L516 1024M563 142L558 121L560 118M560 134L561 133M554 119L557 122L563 142M903 102L921 87L932 88L939 82M344 972L333 960L300 917M852 520L859 527L863 539L867 555L866 562L873 568M873 568L878 574L890 579L894 586L898 587L901 584L903 576L908 572L919 570L934 575L938 551M576 196L569 195M571 251L542 264M777 147L750 136M155 775L160 774L168 780M171 784L176 788M205 344L196 340L182 338M185 471L188 438M187 476L187 476M305 552L309 555L315 553L317 540L356 483M355 483L309 551L305 552M375 283L370 276L360 269M380 264L366 273M312 269L291 303M248 111L243 125L230 147M244 156L248 159M421 161L417 173M442 175L437 176L436 179M437 188L439 209L443 218M348 193L359 264M325 247L301 240M542 264L531 293M536 302L544 314L562 327L602 336M327 320L331 334M358 315L331 334M237 1067L244 1066L243 1074L246 1077L255 1067L267 1068M267 1068L287 1070L300 1076M308 875L315 883L319 903L329 915M668 59L681 77M926 -1L931 -0L933 -8M939 82L943 71L939 53L947 43L950 29M37 637L33 648M230 733L244 736M244 736L250 737M259 79L261 75M236 69L237 66M55 1055L84 1057L99 1061L129 1077M714 636L724 641L747 642L751 640L750 629L755 629L759 638L747 658L750 679L755 685L765 687L778 699L787 704L805 704L816 699L849 692L868 684M930 528L930 517L921 519L916 518L899 491L903 452L885 415L875 374L877 363M-0 330L10 366M872 674L865 649L851 624L846 608L832 588L824 572M619 317L618 316M469 172L445 175L417 173L406 165L401 158M466 202L473 212M400 150L394 148M402 144L399 149M296 634L291 625L276 611M270 604L266 599L261 576M276 607L281 599L283 591M265 608L228 601M266 613L266 621L259 648M274 615L296 638M276 611L275 606L270 604M171 784L166 805M172 783L168 780M176 788L174 782M164 810L162 820M166 805L164 810M181 794L176 788M181 794L181 798M182 798L181 794M181 804L182 800M181 800L181 804M180 798L180 798M211 863L211 863M206 862L209 864M209 863L206 862M211 863L212 861M212 861L210 863M210 865L210 868M312 871L312 865L298 854L290 838L281 833L259 830L240 817M311 878L310 875L312 871M312 871L306 873M358 878L358 878M358 878L339 882M340 883L357 880M339 884L339 884M334 888L338 884M337 882L334 888M386 953L381 954M397 937L420 923L426 923L455 938L460 965M350 1044L341 1033M392 985L407 980L415 988L422 989L428 998M350 1047L354 1050M354 1050L351 1045M351 1045L351 1045M281 943L296 921M185 821L181 804M187 827L187 827M186 828L188 833M188 833L187 828M206 862L196 857L188 833M185 821L186 827M187 827L185 821M209 875L210 868M240 815L240 815M232 814L237 817M237 814L232 814M114 1132L125 1085L129 1077L140 1067M969 -10L954 8L951 26L949 29M851 239L849 223M851 239L851 244M292 1004L251 993L233 997L224 994M612 45L632 84L631 89M775 171L774 162M774 162L772 167L769 168M783 143L815 92L819 79L840 41L854 6M854 6L871 -21L893 -70L904 -87L920 -104M615 40L630 33M602 123L609 122M607 112L608 119M657 178L640 192M622 154L624 157M625 158L612 170M626 156L626 156M575 186L569 195L572 202M574 183L546 179M565 154L575 182M578 181L571 173L565 149M572 202L581 189M505 1136L463 1078L443 1063L430 1003M246 402L247 400M262 384L281 370M202 400L189 395M456 244L439 256M520 195L519 180L504 174M515 185L518 186M504 174L492 170L469 172M501 176L502 173L499 172M512 178L515 179M501 176L504 175L512 178M521 216L525 264M521 216L521 214M519 199L521 214M521 214L520 198M172 748L183 755L195 757L232 747L235 748L234 752L220 762M172 748L184 757L196 758L212 756L213 761M504 787L505 784M505 784L506 783M461 884L453 879L453 876L456 875L461 877L468 884L476 897L482 915L485 937L485 956L493 1006L506 1031M506 1030L514 1025M506 1031L506 1030M514 1025L516 1024M-5 613L9 613M417 174L410 191M-4 319L0 328M240 446L268 436M265 442L265 439M159 115L145 109M173 120L189 124M190 123L173 119M827 326L831 316L831 304L826 285L812 266M827 326L825 327M488 336L477 339M172 993L182 1005L223 1033L226 1040L224 1045L196 1074L184 1096M430 1003L428 998M157 832L160 826M159 824L155 827M252 735L284 732M252 735L244 736M376 720L374 722L374 736M452 782L405 748L387 731M386 953L397 937M168 780L171 784M66 509L89 554L93 573M164 729L166 738L172 748M299 917L296 921M296 921L300 918M209 875L209 878M212 879L209 875M114 677L119 666M71 650L56 651M417 173L417 174M397 244L395 252M525 306L530 296M873 681L873 681M870 681L868 684M878 683L873 681M868 684L871 683M873 680L872 674M872 674L871 680M872 683L878 683M503 780L502 782L504 787M91 160L99 164M77 158L91 160M131 73L142 37M167 169L161 179M161 179L152 194M11 21L-2 42M0 328L-1 331L-7 334M213 357L211 361M186 403L166 430M247 400L262 384M344 282L313 265M312 269L343 285M354 292L357 295M360 293L355 290M360 269L359 264M376 372L382 368M366 273L362 276M172 589L175 591M175 588L172 589M466 268L449 229M526 292L529 294M795 876L791 865M848 224L851 239M881 117L895 140M132 278L140 278M683 78L683 84M686 75L683 84M683 84L679 104M237 156L229 196M12 198L4 200M4 200L-30 199M33 143L53 150M22 137L25 138M36 85L33 85M61 89L36 85M131 106L118 104L89 94L61 89M237 156L244 156M240 151L237 153M237 153L237 156M5 94L-15 107M31 189L29 191M29 191L21 196M0 257L-0 259M583 185L578 181L575 182M586 191L587 191M587 188L583 185M390 155L392 159L397 161M394 148L391 151L390 155M397 161L401 157M401 157L402 153L400 150M529 295L526 302M265 607L266 613L269 615L274 615M270 604L265 607M274 615L276 611M681 77L664 78M574 183L575 185M546 179L527 177M523 196L520 198M575 185L581 189M501 176L443 218M313 265L312 269M614 138L628 120M103 167L99 164M212 861L217 847L228 840L232 839L247 844L271 842L285 849L308 875M210 868L211 865M86 273L66 265L54 255L43 249L19 248M716 48L718 48M518 186L519 199M515 179L514 183M446 224L448 230M824 572L825 567L835 560L852 532L852 526L844 500L831 480L815 464L815 437L802 432L803 428L815 422L820 409L817 407L804 413L792 413L791 408L798 392M980 705L988 719L992 721L1001 717L1023 699L1027 699L1019 717L1028 742L1022 759L1020 777L1017 791L1018 800M11 589L12 593M443 218L446 224M848 223L848 224M938 551L932 559L930 559L926 556L930 528M895 140L889 140L886 147M435 1062L423 1088M443 1063L435 1062M240 151L200 127M244 156L245 152M199 127L236 150L237 153M243 238L225 235M264 232L233 222M283 236L264 232M53 150L77 158M89 121L93 123M437 210L440 212M439 209L437 210M466 268L493 319M449 233L466 268M298 243L289 252M292 254L345 192M250 342L262 319M262 319L272 299L288 255M265 350L250 341L235 338L223 339L205 344M265 350L273 357M526 302L523 308M612 171L626 159M622 154L614 138M626 156L622 154M182 338L169 327L158 326M211 361L202 373M716 48L695 65M718 48L728 40L762 -1M688 74L699 62L718 48M688 74L686 75M298 548L305 552M263 441L265 442M946 29L943 26L939 -5L947 -26L957 -40M949 29L946 29M655 821L654 817L660 808L659 806M750 943L764 951L790 957L817 979L815 983L796 985L777 982L758 975L754 977L764 986L768 997L785 1025L799 1037L796 1047L789 1052L770 1052L748 1032L724 1018L660 1007L636 1007L579 1025L567 1022L555 1017L543 1004L522 937L525 927L536 919L538 915L535 911L519 900L517 896L525 874L527 863L542 854L544 849L539 839L538 826L523 814L504 787M162 820L159 824M160 826L162 820M877 363L873 342M873 342L867 327L851 309L844 294L843 284L849 259M250 737L199 751L188 749L179 743M562 1027L567 1022M813 166L808 154L805 152L783 148M161 1107L162 1094L160 1088L152 1079L148 1060L149 1056M460 965L448 976M281 1056L253 1057L237 1067M245 152L240 151M448 230L449 233M711 269L707 272M708 274L711 269M53 1057L55 1055M55 1055L53 1054M18 691L29 695M29 694L18 691M89 280L86 273M97 281L97 276L94 273L86 273M82 303L95 287L97 281M140 1067L143 1063M587 191L587 188M575 182L574 183M238 457L238 454M681 77L683 78M686 75L681 77M221 64L259 79M630 33L648 24M697 196L692 190M697 197L697 196M867 128L872 130M867 128L841 134M872 130L871 127L867 128M886 147L881 147M881 147L872 130M881 147L884 149L886 147M224 224L240 220L266 201L307 154L317 149L348 146L350 143M628 120L625 117M620 116L625 117M631 153L627 156M627 157L631 153M187 475L185 471M185 471L185 475M615 316L615 316M608 337L616 317M777 147L778 148M780 146L777 147M783 148L781 147M780 148L783 148M781 147L780 146M778 148L780 148M783 143L777 151M777 151L783 143M774 162L777 151M706 191L706 192M656 222L659 223M651 217L656 222M658 222L651 217M659 223L658 222M708 274L684 244L659 223M225 223L192 217L173 222M769 849L769 853M769 853L772 850M231 148L244 125L249 112M495 323L493 319M497 328L495 323M184 480L186 478M185 478L184 480M773 182L773 185M773 185L774 183M94 536L96 538M96 538L95 536M91 528L83 513M83 513L90 529M83 513L80 507L77 506M112 677L114 678M114 677L112 677M176 738L174 737M176 738L175 736M114 678L122 681L159 685L170 690L176 702L173 728L174 737M112 677L105 672L104 667M179 743L176 738M227 729L230 733M225 734L230 733M220 762L215 762M220 762L214 764M226 235L225 223M225 221L224 223M189 124L194 125M194 124L190 123M19 247L19 248M641 82L636 82L632 75L616 42L618 37M609 754L599 753L577 762M577 762L582 762L599 755L609 754M527 774L551 766L577 762M21 196L15 198M15 198L12 198M226 221L229 196M225 223L226 221M229 196L225 221M621 377L625 383L642 397L661 409M661 409L627 384L621 377M621 377L615 351M530 294L529 294M529 294L529 295M536 302L530 294M529 295L536 302M530 296L531 293M531 293L529 295M465 155L538 137M299 724L303 722L308 727L320 723L330 729L339 706M202 400L228 398M367 122L391 129L407 130M73 510L73 507M527 957L524 961L515 987M245 720L233 715M461 884L452 884L427 898L405 901L396 904L391 901L381 887L367 878L359 879M-9 284L5 283M95 536L91 528M90 529L94 536M117 212L145 109M172 977L188 974L246 952M382 368L429 354M356 483L355 483M730 754L727 748L696 731L689 728L682 730L672 729L651 719L641 710L629 705M74 507L73 507"/>
 <path class="r3" d="M53 1058L44 1057L21 1039L-3 1000L-38 966L-47 950L-58 892L-85 825L-82 792L-84 779L-118 714L-128 682L-131 640M774 183L779 177M586 266L534 300M229 446L224 444M194 125L198 127M194 125L195 110M198 126L194 124M180 592L230 603M216 752L212 764L207 766L168 755L158 756L152 760L146 774M238 699L218 744M237 459L260 576M780 861L794 878M397 755L343 711L324 682M928 866L902 867L896 863L883 844L880 842L875 842M875 842L861 851L858 856L866 897M838 890L811 891L795 876M468 780L446 782L429 778L419 773L397 755M150 977L142 917L143 886M143 1063L143 1061M151 1112L144 1069M6 610L-51 531L-81 497M321 1113L327 1107L326 1102L300 1076L343 1093L351 1091L352 1089L328 1061L326 1050L330 1044M238 690L238 699M938 870L947 875L962 878L974 884L982 891L992 905L995 914L1008 924L1018 941L1019 948L1017 961L1020 977L1044 1000M198 127L176 151L167 169L168 202L172 226M370 307L365 310M211 351L210 320L191 308M371 323L370 307M98 395L94 392L93 388M104 398L98 395M87 391L98 396M104 399L161 430L174 435L201 440M210 352L224 375M709 189L741 171L748 170M364 997L374 986L376 965M207 441L231 448L246 447M525 309L534 302M75 342L76 348L67 382M732 857L689 878L633 898L621 900M795 876L786 866M866 897L863 901M509 785L515 789M515 789L511 782M267 364L239 384L234 394M265 630L253 667L241 683M140 798L145 793L148 774M146 774L144 791L139 797M204 767L213 766L218 752M227 731L239 700M245 687L254 669L266 630M218 744L216 752M218 752L220 744M220 744L227 731M168 185L168 171L171 162L177 152L200 127M266 630L269 618M172 226L179 261L182 299L188 307M1018 800L1014 810L1009 815L979 827L966 844L965 850M189 307L189 307M189 309L190 316L210 352M189 307L173 226M231 450L234 452M385 296L370 307M794 878L813 897L852 912L859 912L864 908L867 903L866 897M199 89L176 151M224 63L214 58L211 59L210 62M74 338L75 342M375 965L373 986L368 992L358 997M173 226L173 223M201 440L231 450M218 442L166 430L104 398M264 603L268 618M244 604L181 590M289 625L272 612M243 605L272 613M288 626L296 638M266 603L261 576M68 696L139 797L152 823L157 839L161 857L166 864M53 674L37 654M166 864L162 856L158 835L141 798L68 696M146 1036L150 1005L150 977M358 315L360 321L371 323M146 1036L143 1061M143 1061L146 1036M210 62L214 61L221 64M148 774L154 760L162 756L170 756L204 767M535 301L706 192M371 323L381 433M269 618L266 603M268 618L265 630M10 1026L23 1043L43 1057M-85 806L-86 825L-59 896L-51 946L-47 957L-37 970L-8 997L10 1026M285 381L277 362M296 634L289 625M296 638L324 682M431 395L481 344L525 309M324 682L296 634M230 603L243 605M272 612L244 604M272 613L288 626M378 952L378 952M376 965L378 959M375 957L375 965M354 999L349 1009L343 1030L330 1044M330 1044L345 1031L350 1009L359 1001M330 927L323 930L305 919M295 915L286 911L256 908L248 903L227 882L185 876L179 874L166 864M330 927L353 942L372 952L374 956M843 223L848 224M849 223L848 223M773 175L773 182M234 394L238 396M224 375L230 403M237 382L230 382M486 780L468 780M486 780L506 783M511 782L503 780M383 439L351 448L345 448L312 429L252 405L239 393M384 441L431 395M89 724L87 724M144 866L143 886M238 457L234 449L229 446M143 886L144 880M98 396L104 399M224 444L218 442M838 220L843 223M359 1001L364 997M358 997L354 999M244 689L245 687M239 700L244 689M238 687L238 690M241 683L238 687M305 919L300 917M786 866L781 860M195 110L199 89M221 64L224 63M230 63L224 63M378 443L384 441M381 433L384 441M386 439L381 433M0 257L-8 261M99 339L94 332M493 331L430 394M521 309L493 331M506 783L509 785M260 576L264 603M261 576L238 457M234 452L237 459M43 1057L48 1059L53 1059M199 89L210 62M94 332L84 324M277 362L273 361L267 364M239 393L234 394M238 396L253 407L309 429L345 449L378 443M848 223L838 220M848 224L849 224M863 901L848 892L838 890M748 170L782 187L838 220M607 894L615 899L621 900M621 900L607 894M607 894L603 886L599 866L595 858L557 822L529 804L515 789M200 127L198 126M198 126L198 127M67 382L87 391M93 388L99 339M144 1069L143 1063M230 382L225 374M94 332L85 323M72 340L75 342M665 216L656 221M706 191L665 216M594 261L586 266M629 238L594 261M635 235L629 238M656 221L635 235M938 870L935 864M933 865L938 870M299 916L299 916M299 917L295 915M709 189L706 191M706 192L709 189M365 310L358 315M732 857L751 848L760 846L769 849L780 861M781 860L769 848L759 845L750 846L732 857M201 440L207 441M37 654L53 674M37 654L6 610M68 696L53 674M225 374L211 351M503 780L486 780M198 127L199 127M928 866L942 863M942 863L928 866M965 850L960 859L942 863M85 323L82 320M19 247L0 257M-11 263L19 248M534 302L535 301M534 300L521 309M430 394L383 439M173 223L168 185"/>
 <path class="r2" d="M109 853L31 840M33 842L112 855M31 840L-42 827M-40 829L24 840M24 840L33 842"/>
 <path class="r1" d="M4 882L-18 885M53 650L47 643M722 -29L691 -5L645 23L563 58L454 118L437 125L398 126L374 121L227 62M669 116L699 129M101 298L58 355M126 235L120 294L103 364M571 115L605 108M437 146L459 141M207 6L205 8L193 58M155 165L136 203L126 235M391 983L376 984L236 946M81 748L88 763M177 593L177 593M326 318L235 385L230 396L231 409M229 456L214 489M95 665L105 666M105 666L142 667L150 665L161 659L169 649L173 639L179 593M-54 443L-20 491L16 599M389 986L411 976L433 975M108 290L138 174L151 147M46 665L95 665M82 695L80 704M80 704L79 730L81 748M90 684L88 673M45 644L73 679M75 677L53 650M80 212L81 213M193 77L197 62L203 62M437 144L395 152L354 141M497 129L459 138M353 143L395 154L407 153L437 146M354 141L338 136M227 102L200 94M205 98L264 116M632 82L649 102L669 116M605 108L626 101L647 85M647 85L776 -69M646 82L637 91L625 99L604 106M604 106L579 111M346 284L312 266M246 447L263 439M268 436L282 416M83 426L62 463L60 481L63 497L90 549L95 563L95 574L86 657M155 174L170 146L181 111M106 364L122 297L130 232L139 203L155 174M103 364L83 426M87 424L106 364M815 188L864 198L902 209L946 211L1007 209M92 634L98 577L97 560L94 550L67 499L63 481L66 461L87 424M-21 403L41 376L54 362M58 355L52 361M59 356L102 299M459 141L512 129M459 138L437 144M338 136L227 102M158 81L74 56L32 49L1 48M46 1155L56 1118L56 1104M515 185L519 182M527 177L540 168M612 43L632 82M229 446L229 456M276 357L376 285M124 220L106 289M71 204L54 201L31 191M88 211L81 211M97 213L141 218L252 243L287 254L346 286M175 592L170 641L161 657L149 664L141 665L106 664M106 664L95 664M95 664L45 663M221 475L233 455L246 447M180 588L185 548L220 479M88 657L92 634M183 914L192 926L205 936L228 946L371 985L389 986M448 230L445 232M376 285L401 268M77 875L68 877M54 362L59 356M52 361L41 372L-23 401M232 440L229 446M579 111L514 126M31 191L10 186M10 188L30 191M-18 886L4 884M4 884L68 878M68 877L4 882M68 878L79 877M565 149L588 133M564 146L560 150M45 663L40 667L21 708M36 871L22 723L23 708M167 107L164 116M183 94L170 138M186 85L183 94M185 94L188 86M188 86L194 65M285 381L282 370M282 370L277 362M199 96L205 98M193 58L186 85M106 289L101 298M211 935L193 918L137 829L91 761M32 847L35 873M20 608L45 644M36 886L52 1058M52 1058L53 1079M53 1058L38 886M433 975L447 977L455 986L475 1055L504 1102L513 1130M667 112L648 99L636 85M496 196L448 230M37 878L36 871M214 489L186 541M73 679L75 682M81 685L75 677M86 657L85 672M85 672L84 681M84 681L82 695M90 704L90 684M87 715L90 704M88 673L88 657M85 747L83 730L87 715M172 88L199 96M200 94L173 86M340 138L353 143M263 439L268 436M81 213L97 213M97 212L90 211M81 211L72 221M10 186L-51 184M30 191L54 203L71 206M72 221L64 228L27 242M72 224L81 213M186 541L181 555L177 587M312 266L291 254L258 243L143 217L97 212M231 409L233 439M554 119L571 115M-73 93L-52 78L-5 52L21 50L41 53M41 53L74 60L160 85M53 1079L56 1104M164 116L138 168L126 212M282 416L287 399L285 381M756 -50L708 7M708 7L659 65M650 76L646 82M401 268L449 233M413 256L326 318M203 62L206 61M189 90L193 77M1007 205L947 209L903 208L824 185L804 183L764 165L745 142L700 125M277 362L276 357M700 125L667 112M659 65L650 76M445 232L413 256M236 946L211 935M16 599L20 608M452 230L498 197M887 1347L885 1354L880 1357L847 1365L833 1366L746 1353L692 1328L678 1312L671 1300L665 1285L661 1263L655 1253L618 1229L531 1148L517 1133L505 1098L476 1052L468 1018L459 992L453 980L445 974L432 973L411 975L391 983M160 85L172 88M166 118L169 108M170 138L161 156M161 156L155 165M227 62L212 56L207 59L205 64M264 116L340 138M21 708L20 722L32 847M23 708L41 668L46 665M449 233L452 230M88 755L85 747M56 1104L53 1058M173 86L158 81M233 439L232 440M181 111L185 94M1 48L-15 53M203 62L205 64M102 299L108 290M126 212L124 220M151 147L158 135M158 135L163 123M163 123L166 118M194 65L203 32L208 8L207 6M37 882L37 878M35 873L35 878M35 878L35 882M35 882L36 886M38 886L37 882M588 133L602 123M578 137L564 146M498 197L515 185M514 183L496 196M519 180L514 183M519 182L527 177M539 165L519 180M540 168L559 154M587 131L578 137M560 150L539 165M559 154L564 150M564 150L565 149M512 129L515 128M515 128L554 119M511 126L497 129M514 126L511 126M220 479L221 475M699 129L739 143L746 150L759 167L766 172L803 187L815 188M-47 186L10 188M79 877L90 876M90 874L77 875M71 206L80 212M88 211L71 204M19 248L42 237L58 231M27 242L19 247M58 231L72 224M90 211L88 211M88 763L137 834L183 914M91 761L88 755M47 643L30 619L19 600L-19 491L-31 470L-52 442"/></g>
-            <g class="route-line" aria-hidden="true">
-              <path class="leg" data-leg="1" d="M676 903 C 610 800, 390 640, 333 400"/>
-              <path class="leg" data-leg="2" d="M333 400 C 335 262, 560 190, 698 182"/>
-              <path class="leg" data-leg="3" d="M698 182 C 790 180, 870 130, 930 66"/>
-            </g>
-            <g class="places" aria-hidden="true">
-              <text x="473" y="830" text-anchor="middle">Mkalles</text>
-              <text x="195" y="490" text-anchor="middle">Sin el Fil</text>
-              <text x="130" y="250">← Beirut</text>
-              <text x="950" y="430" text-anchor="end">Broummana →</text>
-            </g>
-          </svg>
-          <button class="stop" type="button" data-stop="mansourieh" style="--x:66.2%;--y:89.9%" aria-pressed="false" aria-controls="stop-mansourieh"><span class="dot"></span><span class="label">Mansourieh</span></button>
-          <button class="stop" type="button" data-stop="dekwaneh" style="--x:25.4%;--y:37.5%" aria-pressed="false" aria-controls="stop-dekwaneh"><span class="dot"></span><span class="label">Dekwaneh</span></button>
-          <button class="stop" type="button" data-stop="jdeideh" style="--x:68.8%;--y:14.8%" aria-pressed="true" aria-controls="stop-jdeideh"><span class="dot"></span><span class="label">Jdeideh</span></button>
-          <button class="stop stop-next" type="button" data-stop="next" style="--x:96.4%;--y:2.7%" aria-pressed="false" aria-controls="stop-next"><span class="dot"></span><span class="label">Next stop</span></button>
+                <g class="map__route" aria-hidden="true">
+                  <path class="leg" d="M676 903 C 610 800, 390 640, 333 400"/>
+                  <path class="leg" d="M333 400 C 335 262, 560 190, 698 182"/>
+                  <path class="leg leg--next" d="M698 182 C 790 180, 870 130, 930 66"/>
+                </g>
+                <g class="map__places" aria-hidden="true">
+                  <text x="473" y="830" text-anchor="middle">Mkalles</text>
+                  <text x="236" y="500" text-anchor="middle">Sin el Fil</text>
+                  <text x="154" y="250">Beirut</text>
+                  <text x="944" y="430" text-anchor="end">Broummana</text>
+                </g>
+              </svg>
+              <span class="pin" data-pin="0" style="--x:66.2%;--y:89.9%" aria-hidden="true"><span class="pin__n">01</span><span class="pin__label">Mansourieh</span></span>
+              <span class="pin" data-pin="1" style="--x:25.4%;--y:37.5%" aria-hidden="true"><span class="pin__n">02</span><span class="pin__label">Dekwaneh</span></span>
+              <span class="pin is-on" data-pin="2" style="--x:68.8%;--y:14.8%" aria-hidden="true"><span class="pin__n">03</span><span class="pin__label">Jdeideh</span></span>
+              <span class="pin pin--next" data-pin="3" style="--x:90%;--y:5.5%" aria-hidden="true"><span class="pin__n">04</span><span class="pin__label">Your team</span></span>
+            </div>
+            <p class="map__note">Distances are town centre to town centre, as the crow flies. Map data © OpenStreetMap contributors.</p>
+          </div>
         </div>
 
-        <div class="stops" aria-live="polite">
-          <article id="stop-mansourieh" class="stop-card" data-card="mansourieh">
-            <p class="km"><span class="m">Home</span> Mansourieh</p>
-            <h3>BEL Lab Experts</h3>
-            <p class="meta">Part-time, summers 2021 to 2024</p>
-            <p>Maintained networks, computer hardware, servers and electrical systems. The layer under all the others, learned by hand.</p>
-          </article>
-          <article id="stop-dekwaneh" class="stop-card" data-card="dekwaneh">
-            <p class="km"><span class="m">3.6 km</span> from home, as the crow flies</p>
-            <h3>CCSS</h3>
-            <p class="meta">Computer and Communications Services and Solutions. Internship, June to August 2024</p>
-            <p>Developed a blood bank database in SQL with SQL Server Management Studio, and built a full-stack desktop and web application with an HTML and CSS front end and a .NET back end.</p>
-          </article>
-          <article id="stop-jdeideh" class="stop-card" data-card="jdeideh">
-            <p class="km"><span class="m">4.3 km</span> from home, as the crow flies</p>
-            <h3>Brain SARL</h3>
-            <p class="meta">Software developer, full-time, July 2025 to now. Intern, May to July 2025</p>
-            <ul class="ticks">
-              <li>Develop and test the company's Windows application in C# and ASP.NET, in Visual Studio.</li>
-              <li>Write SQL queries and stored procedures, and restore databases in SSMS.</li>
-              <li>Write the APIs the application runs on.</li>
-              <li>Help users understand the application and get the most out of it.</li>
-              <li>As an intern, designed and built a sales analytics web app end to end: SQL optimisation, a .NET back end, and dashboards with statistics and PDF export.</li>
+        <figure class="panorama">
+          <img src="assets/img/metn-1940s.jpg" width="2200" height="1539" loading="lazy" alt="Black and white photograph: pine-covered hills of the Metn falling away to Beirut and the Mediterranean, with two tiled houses in the foreground.">
+          <figcaption>The Metn hills running down to Beirut and the sea, seen from Broummana in the 1940s.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ STACK ============ -->
+    <section class="section wrap" id="stack" aria-labelledby="stack-title">
+      <div class="section__head">
+        <h2 id="stack-title" class="plate sign screws"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">أدوات</span><span class="sign__en">Stack</span></h2>
+        <p class="section__intro">From the stored procedure up to the screen, and lately inside the model too. <span class="hint">Pick any tool to see where I've used it.</span></p>
+      </div>
+
+      <div class="stack">
+        <div class="stack__groups">
+          <div class="toolgroup">
+            <h3 class="toolgroup__name">Every day</h3>
+            <div class="toolgroup__tools">
+              <button class="tool" type="button" data-tech="csharp" aria-pressed="true">C#</button>
+              <button class="tool" type="button" data-tech="aspnet" aria-pressed="false">ASP.NET</button>
+              <button class="tool" type="button" data-tech="dotnet" aria-pressed="false">.NET</button>
+              <button class="tool" type="button" data-tech="sqlserver" aria-pressed="false">SQL Server</button>
+              <button class="tool" type="button" data-tech="ssms" aria-pressed="false">SSMS</button>
+              <button class="tool" type="button" data-tech="storedprocs" aria-pressed="false">Stored procedures</button>
+              <button class="tool" type="button" data-tech="rdlc" aria-pressed="false">RDLC reports</button>
+              <button class="tool" type="button" data-tech="visualstudio" aria-pressed="false">Visual Studio</button>
+            </div>
+          </div>
+          <div class="toolgroup">
+            <h3 class="toolgroup__name">On the web</h3>
+            <div class="toolgroup__tools">
+              <button class="tool" type="button" data-tech="react" aria-pressed="false">React</button>
+              <button class="tool" type="button" data-tech="typescript" aria-pressed="false">TypeScript</button>
+              <button class="tool" type="button" data-tech="javascript" aria-pressed="false">JavaScript</button>
+              <button class="tool" type="button" data-tech="html" aria-pressed="false">HTML and CSS</button>
+              <button class="tool" type="button" data-tech="node" aria-pressed="false">Node.js</button>
+              <button class="tool" type="button" data-tech="express" aria-pressed="false">Express</button>
+              <button class="tool" type="button" data-tech="vite" aria-pressed="false">Vite</button>
+            </div>
+          </div>
+          <div class="toolgroup">
+            <h3 class="toolgroup__name">Data</h3>
+            <div class="toolgroup__tools">
+              <button class="tool" type="button" data-tech="sqlserver" aria-pressed="false">SQL Server</button>
+              <button class="tool" type="button" data-tech="postgresql" aria-pressed="false">PostgreSQL</button>
+              <button class="tool" type="button" data-tech="sqlite" aria-pressed="false">SQLite</button>
+              <button class="tool" type="button" data-tech="drizzle" aria-pressed="false">Drizzle ORM</button>
+              <button class="tool" type="button" data-tech="supabase" aria-pressed="false">Supabase</button>
+            </div>
+          </div>
+          <div class="toolgroup">
+            <h3 class="toolgroup__name">AI</h3>
+            <div class="toolgroup__tools">
+              <button class="tool" type="button" data-tech="python" aria-pressed="false">Python</button>
+              <button class="tool" type="button" data-tech="rag" aria-pressed="false">RAG</button>
+              <button class="tool" type="button" data-tech="intent" aria-pressed="false">Intent classification</button>
+              <button class="tool" type="button" data-tech="ollama" aria-pressed="false">Ollama</button>
+              <button class="tool" type="button" data-tech="gemma" aria-pressed="false">Gemma 3</button>
+              <button class="tool" type="button" data-tech="safety" aria-pressed="false">Safety checks for LLM replies</button>
+            </div>
+          </div>
+          <div class="toolgroup toolgroup--plain">
+            <h3 class="toolgroup__name">Also</h3>
+            <p>Git and GitHub, Windows and Linux, Java and Android Studio, Photoshop, Illustrator, Adobe XD.</p>
+          </div>
+          <div class="toolgroup toolgroup--plain">
+            <h3 class="toolgroup__name">Languages</h3>
+            <p>Arabic (native), French (proficient), English (B2).</p>
+          </div>
+        </div>
+
+        <div class="stack__aside">
+          <div class="usage plate plate--white" id="usage" aria-live="polite">
+            <h3 class="usage__title">Where I've used <span data-usage-name>C#</span></h3>
+            <ul class="usage__list" data-usage-list>
+              <li><span class="usage__where">Brain SARL</span><span class="usage__what">Develop and test the company's Windows application in C# and ASP.NET, in Visual Studio.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li>
+              <li><span class="usage__where">Brain SARL</span><span class="usage__what">The sales analytics web app, built end to end.</span><span class="usage__when">Intern, May to July 2025</span></li>
             </ul>
-          </article>
-          <article id="stop-next" class="stop-card" data-card="next">
-            <p class="km"><span class="m">Next</span> stop: your team</p>
-            <h3>Looking for my next role</h3>
-            <p>Full-time software developer roles, full-stack or AI: on-site or hybrid in Lebanon, or remote from Mansourieh.</p>
-            <a class="btn" href="#contact">Get in touch</a>
-          </article>
-          <ol class="legend" aria-label="All stops, in order">
-            <li><button type="button" data-stop="mansourieh" aria-pressed="false"><span class="when">2021–2024</span><span>Mansourieh, BEL Lab Experts</span></button></li>
-            <li><button type="button" data-stop="dekwaneh" aria-pressed="false"><span class="when">2024</span><span>Dekwaneh, CCSS</span></button></li>
-            <li><button type="button" data-stop="jdeideh" aria-pressed="true"><span class="when">2025–now</span><span>Jdeideh, Brain SARL</span></button></li>
-            <li><button type="button" data-stop="next" aria-pressed="false"><span class="when">Next</span><span>Your team</span></button></li>
-          </ol>
+          </div>
         </div>
       </div>
 
-      <figure class="panorama wrap">
-        <div class="panorama-frame"><img src="assets/img/metn-1940s.jpg" width="2200" height="1539" loading="lazy" alt="Black and white photograph: pine-covered hills of the Metn falling away to Beirut and the Mediterranean, with two tiled houses in the foreground."></div>
-        <figcaption>The Metn hills running down to Beirut and the sea, seen from Broummana in the 1940s.</figcaption>
-      </figure>
-    </section>
-
-    <!-- Toolkit -->
-    <section id="toolkit" class="toolkit wrap" aria-labelledby="toolkit-title">
-      <div class="toolkit-head">
-        <h2 id="toolkit-title" class="l reveal">What I work with</h2>
-        <p class="statement reveal">Comfortable from the stored procedure up to the screen, and lately inside the model too.</p>
+      <!-- Where each tool was used: the picker reads these. One source for the copy. -->
+      <div class="usage-data" hidden>
+        <template data-for="csharp" data-name="C#"><li><span class="usage__where">Brain SARL</span><span class="usage__what">Develop and test the company's Windows application in C# and ASP.NET, in Visual Studio.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li><li><span class="usage__where">Brain SARL</span><span class="usage__what">The sales analytics web app, built end to end.</span><span class="usage__when">Intern, May to July 2025</span></li></template>
+        <template data-for="aspnet" data-name="ASP.NET"><li><span class="usage__where">Brain SARL</span><span class="usage__what">Develop and test the company's Windows application in C# and ASP.NET.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li></template>
+        <template data-for="dotnet" data-name=".NET"><li><span class="usage__where">Brain SARL</span><span class="usage__what">A .NET back end for the sales analytics web app.</span><span class="usage__when">Intern, May to July 2025</span></li><li><span class="usage__where">CCSS</span><span class="usage__what">A full-stack desktop and web application with a .NET back end.</span><span class="usage__when">Internship, June to August 2024</span></li><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">The .NET API.</span><span class="usage__when">Final-year project at USJ</span></li></template>
+        <template data-for="sqlserver" data-name="SQL Server"><li><span class="usage__where">Brain SARL</span><span class="usage__what">SQL queries and stored procedures, and database restores in SSMS.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li><li><span class="usage__where">Brain SARL</span><span class="usage__what">SQL optimisation for the sales analytics web app.</span><span class="usage__when">Intern, May to July 2025</span></li><li><span class="usage__where">CCSS</span><span class="usage__what">A blood bank database in SQL with SQL Server Management Studio.</span><span class="usage__when">Internship, June to August 2024</span></li></template>
+        <template data-for="ssms" data-name="SSMS"><li><span class="usage__where">Brain SARL</span><span class="usage__what">Restore databases in SSMS.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li><li><span class="usage__where">CCSS</span><span class="usage__what">A blood bank database in SQL with SQL Server Management Studio.</span><span class="usage__when">Internship, June to August 2024</span></li></template>
+        <template data-for="storedprocs" data-name="stored procedures"><li><span class="usage__where">Brain SARL</span><span class="usage__what">Write SQL queries and stored procedures.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li></template>
+        <template data-for="rdlc" data-name="RDLC reports"><li><span class="usage__where">Brain SARL</span><span class="usage__what">Reports for the company's Windows application.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li></template>
+        <template data-for="visualstudio" data-name="Visual Studio"><li><span class="usage__where">Brain SARL</span><span class="usage__what">Develop and test the company's Windows application in C# and ASP.NET, in Visual Studio.</span><span class="usage__when">Software developer, full-time, July 2025 to now</span></li></template>
+        <template data-for="react" data-name="React"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">React web and mobile front ends.</span><span class="usage__when">Final-year project at USJ</span></li><li><span class="usage__where">Papa's Mia Tacos</span><span class="usage__what">Ordering, the cashier POS and reservations.</span><span class="usage__when">Online ordering and the staff side behind it</span></li></template>
+        <template data-for="typescript" data-name="TypeScript"><li><span class="usage__where">Papa's Mia Tacos</span><span class="usage__what">React, Vite and TypeScript on the front end.</span><span class="usage__when">Online ordering and the staff side behind it</span></li><li><span class="usage__where">BEL Labtronic Store</span><span class="usage__what">The catalogue and shop.</span><span class="usage__when">Online catalogue and shop</span></li></template>
+        <template data-for="javascript" data-name="JavaScript"><li><span class="usage__where">BEL Labtronic Store</span><span class="usage__what">The catalogue and shop.</span><span class="usage__when">Online catalogue and shop</span></li><li><span class="usage__where">This site</span><span class="usage__what">Plain JavaScript, no libraries.</span><span class="usage__when">2026</span></li></template>
+        <template data-for="html" data-name="HTML and CSS"><li><span class="usage__where">CCSS</span><span class="usage__what">An HTML and CSS front end for a desktop and web application.</span><span class="usage__when">Internship, June to August 2024</span></li><li><span class="usage__where">BEL Labtronic Store</span><span class="usage__what">The catalogue and shop.</span><span class="usage__when">Online catalogue and shop</span></li></template>
+        <template data-for="node" data-name="Node.js"><li><span class="usage__where">Lebanese Ice Hockey Federation</span><span class="usage__what">The website, team shop and admin area.</span><span class="usage__when">Node.js, Express 5, SQLite, Stripe</span></li></template>
+        <template data-for="express" data-name="Express"><li><span class="usage__where">Lebanese Ice Hockey Federation</span><span class="usage__what">The website, team shop and admin area.</span><span class="usage__when">Express 5</span></li><li><span class="usage__where">Papa's Mia Tacos</span><span class="usage__what">The API behind ordering, the POS and reservations.</span><span class="usage__when">Online ordering and the staff side behind it</span></li></template>
+        <template data-for="vite" data-name="Vite"><li><span class="usage__where">Papa's Mia Tacos</span><span class="usage__what">The front-end build.</span><span class="usage__when">Online ordering and the staff side behind it</span></li></template>
+        <template data-for="postgresql" data-name="PostgreSQL"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">PostgreSQL behind the .NET API.</span><span class="usage__when">Final-year project at USJ</span></li><li><span class="usage__where">Papa's Mia Tacos</span><span class="usage__what">Dishes, tables, reservations and customers, with Drizzle ORM.</span><span class="usage__when">Online ordering and the staff side behind it</span></li></template>
+        <template data-for="sqlite" data-name="SQLite"><li><span class="usage__where">Lebanese Ice Hockey Federation</span><span class="usage__what">Orders, products and accounts for the team shop.</span><span class="usage__when">Node.js, Express 5, SQLite, Stripe</span></li></template>
+        <template data-for="drizzle" data-name="Drizzle ORM"><li><span class="usage__where">Papa's Mia Tacos</span><span class="usage__what">The data layer over PostgreSQL.</span><span class="usage__when">Online ordering and the staff side behind it</span></li></template>
+        <template data-for="supabase" data-name="Supabase"><li><span class="usage__where">The Départ site</span><span class="usage__what">An anonymous message box, next to a photo jigsaw, Sudoku and a flip-book.</span><span class="usage__when">Puzzle the Change, October 2026</span></li></template>
+        <template data-for="python" data-name="Python"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">The AI service.</span><span class="usage__when">Final-year project at USJ</span></li></template>
+        <template data-for="rag" data-name="RAG"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">A RAG index pulls the right passages from a curated wellness knowledge base.</span><span class="usage__when">Final-year project at USJ</span></li></template>
+        <template data-for="intent" data-name="intent classification"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">A trained intent model works out what the person is asking for.</span><span class="usage__when">Final-year project at USJ</span></li></template>
+        <template data-for="ollama" data-name="Ollama"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">Runs Gemma 3 locally, so conversations stay on our own server.</span><span class="usage__when">Final-year project at USJ</span></li></template>
+        <template data-for="gemma" data-name="Gemma 3"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">Writes the coach's replies, running locally through Ollama.</span><span class="usage__when">Final-year project at USJ</span></li></template>
+        <template data-for="safety" data-name="safety checks for LLM replies"><li><span class="usage__where">Ask Dr. Scott</span><span class="usage__what">Safety detection flags crisis language for an admin to review.</span><span class="usage__when">Final-year project at USJ</span></li></template>
       </div>
-      <dl class="stack">
-        <div class="reveal"><dt>Every day</dt><dd>C#, ASP.NET, .NET, SQL Server, SSMS, stored procedures, RDLC reports, Visual Studio</dd></div>
-        <div class="reveal"><dt>On the web</dt><dd>React, TypeScript, JavaScript, HTML, CSS, Node.js, Express, Vite</dd></div>
-        <div class="reveal"><dt>Data</dt><dd>SQL Server, PostgreSQL, SQLite, Drizzle ORM, Supabase</dd></div>
-        <div class="reveal"><dt>AI</dt><dd>Python, RAG, intent classification, Ollama, Gemma 3, safety checks for LLM replies</dd></div>
-        <div class="reveal"><dt>Also</dt><dd>Git and GitHub, Windows and Linux, Java and Android Studio, Photoshop, Illustrator, Adobe XD</dd></div>
-        <div class="reveal"><dt>Languages</dt><dd>Arabic (native), French (proficient), English (B2)</dd></div>
-      </dl>
     </section>
 
-    <!-- Proof -->
-    <section id="proof" class="proof field-yellow" aria-labelledby="proof-title">
-      <div class="wrap proof-grid">
-        <h2 id="proof-title" class="l reveal">Gold at the Kanz AI Hackathon</h2>
-        <div class="proof-list">
-          <div class="reveal">
-            <h3>Kanz AI Hackathon 2026</h3>
-            <p>Gold certificate. <a href="https://try.ka.nz/ai/karlandraos">See the certificate</a></p>
-          </div>
-          <div class="reveal">
-            <h3>Anthropic Academy</h3>
-            <p><a href="https://academy.claude.com/badges/8e590f06-22ec-403d-b9bb-8f97b631e674">Claude 101</a> and <a href="https://academy.claude.com/badges/fd8a312a-d20d-40cf-90dd-8afc178727b9">Claude Code 101</a> badges.</p>
-          </div>
-          <div class="reveal">
-            <h3>Université Saint-Joseph de Beyrouth</h3>
-            <p>BSc in Computer Science and Business, 2023 to 2026 (Licence en informatique appliquée aux entreprises).</p>
-          </div>
-          <div class="reveal">
-            <h3>Collège de la Sagesse Brasilia</h3>
-            <p>Lebanese Baccalaureate in Life Science, Baabda, 2023.</p>
-          </div>
+    <!-- ============ PROOF + SCOUTS ============ -->
+    <section class="section section--band" id="proof" aria-labelledby="proof-title">
+      <div class="wrap">
+        <div class="section__head">
+          <h2 id="proof-title" class="plate sign screws"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">إنجازات</span><span class="sign__en">Proof</span></h2>
+        </div>
+        <dl class="ledger plate plate--white">
+          <div><dt>Kanz AI Hackathon 2026</dt><dd>Gold certificate. <a href="https://try.ka.nz/ai/karlandraos" target="_blank" rel="noopener">See the certificate</a></dd></div>
+          <div><dt>Anthropic Academy</dt><dd><a href="https://academy.claude.com/badges/8e590f06-22ec-403d-b9bb-8f97b631e674" target="_blank" rel="noopener">Claude 101</a> and <a href="https://academy.claude.com/badges/fd8a312a-d20d-40cf-90dd-8afc178727b9" target="_blank" rel="noopener">Claude Code 101</a> badges</dd></div>
+          <div><dt>Université Saint-Joseph de Beyrouth</dt><dd>BSc in Computer Science and Business, 2023 to 2026 (<span lang="fr">Licence en informatique appliquée aux entreprises</span>)</dd></div>
+        </dl>
+
+        <div class="scouts">
+          <h3 class="plate sign sign--small"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">كشّافة</span><span class="sign__en">Scouts</span></h3>
+          <p>Off the clock I lead and mentor groups of 30 to 40 teenagers with the Lebanese Scouts Association, and I built the website for my Départ, the ceremony that sends a rover on into adult life. <a href="https://karland05.github.io/Depart-Karl/" target="_blank" rel="noopener">Visit the Départ site</a></p>
         </div>
       </div>
     </section>
 
-    <!-- Scouts -->
-    <section id="scouts" class="scouts wrap" aria-labelledby="scouts-title">
-      <figure class="scouts-emblem reveal">
-        <img src="assets/img/troupe-lumiere.webp" width="900" height="666" loading="lazy" alt="Troupe Lumière emblem: two white pines and a tent in front of a yellow sun.">
-      </figure>
-      <div class="scouts-text">
-        <h2 id="scouts-title" class="l reveal">Off the clock: scout leader</h2>
-        <p class="statement reveal">I lead and mentor groups of 30 to 40 teenagers with the Lebanese Scouts Association.</p>
-        <p class="reveal">Every year I help plan and run several events, some for more than 500 people: the operations, the team coordination and, more often than not, the cooking.</p>
-        <p class="reveal">In October 2026 my clan held my Départ, the ceremony that sends a rover on into adult life. Its theme was Puzzle the Change, and I built its website myself: a photo jigsaw, Sudoku, a flip-book and an anonymous message box on Supabase.</p>
-        <ul class="quiet-links reveal"><li><a href="https://karland05.github.io/Depart-Karl/">Visit the Départ site</a></li></ul>
+    <!-- ============ CONTACT ============ -->
+    <section class="section wrap" id="contact" aria-labelledby="contact-title">
+      <div class="section__head">
+        <h2 id="contact-title" class="plate sign screws"><span class="ar" lang="ar" dir="rtl" aria-hidden="true">تواصل</span><span class="sign__en">Contact</span></h2>
+        <p class="section__intro section__intro--big">Hiring? Write to me. <span data-clock>Mansourieh is on Beirut time.</span></p>
       </div>
-      <figure class="shot scouts-poster reveal">
-        <img src="assets/img/puzzle-the-change.webp" width="1000" height="1000" loading="lazy" alt="Puzzle the Change poster: a hiker silhouette placing the last piece of a red jigsaw road.">
-        <figcaption>The Départ's poster.</figcaption>
-      </figure>
-    </section>
-
-    <!-- Contact -->
-    <section id="contact" class="contact field-ink" aria-labelledby="contact-title">
-      <div class="wrap contact-grid">
-        <h2 id="contact-title" class="l reveal">Hiring? Write to me.</h2>
-        <p class="contact-mail reveal"><a href="mailto:karl.andraos05@gmail.com?subject=Hello%20Karl">karl.andraos05@gmail.com</a></p>
-        <ul class="contact-list reveal">
-          <li><span>Phone</span> <a href="tel:+96170285456">+961 70 285 456</a></li>
-          <li><span>WhatsApp</span> <a href="https://wa.me/96170285456">Message me</a></li>
-          <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/karl-andraos/" rel="me">karl-andraos</a></li>
-          <li><span>GitHub</span> <a href="https://github.com/KarlAnd05" rel="me">KarlAnd05</a></li>
-          <li><span>CV</span> <a href="assets/Karl-Andraos-CV.pdf" download>Download the PDF</a></li>
-        </ul>
-        <p class="clock reveal" data-clock>Mansourieh is on Beirut time.</p>
-      </div>
+      <ul class="contacts">
+        <li><a class="plate contact" href="https://wa.me/96170285456" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#i-chat"/></svg><span class="contact__label">WhatsApp</span><span class="contact__value">+961 70 285 456</span></a></li>
+        <li><a class="plate contact" href="mailto:karl.andraos05@gmail.com?subject=Hello%20Karl"><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg><span class="contact__label">Email</span><span class="contact__value">karl.andraos05@gmail.com</span></a></li>
+        <li><a class="plate plate--white contact" href="tel:+96170285456"><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg><span class="contact__label">Phone</span><span class="contact__value">+961 70 285 456</span></a></li>
+        <li><a class="plate plate--white contact" href="assets/Karl-Andraos-CV.pdf" download><svg class="i" aria-hidden="true"><use href="#i-down"/></svg><span class="contact__label">CV</span><span class="contact__value">Download the PDF</span></a></li>
+        <li><a class="plate plate--white contact" href="https://www.linkedin.com/in/karl-andraos/" rel="me noopener" target="_blank"><svg class="i" aria-hidden="true"><use href="#i-linkedin"/></svg><span class="contact__label">LinkedIn</span><span class="contact__value">karl-andraos</span></a></li>
+        <li><a class="plate plate--white contact" href="https://github.com/KarlAnd05" rel="me noopener" target="_blank"><svg class="i" aria-hidden="true"><use href="#i-github"/></svg><span class="contact__label">GitHub</span><span class="contact__value">KarlAnd05</span></a></li>
+      </ul>
     </section>
   </main>
 
-  <footer class="foot wrap">
-    <p class="foot-name xl" aria-hidden="true">Karl Andraos</p>
-    <p class="foot-sign"><span aria-hidden="true">−·− ·− ·−· ·−··</span> Karl, in Morse: a scout habit.</p>
-    <p class="credits">Panorama from Broummana, 1940s: Matson Photo Service, Library of Congress, public domain, via Wikimedia Commons. Map data © OpenStreetMap contributors, ODbL. Project screenshots and photographs are Karl's own.</p>
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__sign"><span class="footer__morse" aria-hidden="true">−·− ·− ·−· ·−··</span> Karl, in Morse: a scout habit.</p>
+      <a class="textlink" href="#top">Back to top<svg class="i" aria-hidden="true"><use href="#i-up"/></svg></a>
+      <p class="footer__credits">Panorama from Broummana, 1940s: Matson Photo Service, Library of Congress, public domain, via Wikimedia Commons. Map data © OpenStreetMap contributors, ODbL. Project screenshots and photographs are Karl's own.</p>
+    </div>
   </footer>
 
   <script src="main.js" defer></script>
