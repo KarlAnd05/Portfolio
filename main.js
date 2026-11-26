@@ -33,7 +33,7 @@
         markTab(e.target.id);
       });
     }, { rootMargin: '-45% 0px -50% 0px' });
-    ['work', 'experience', 'stack', 'proof', 'contact'].forEach(function (id) {
+    ['work', 'experience', 'stack', 'proof', 'contact', 'freelance'].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) spy.observe(el);
     });
@@ -152,6 +152,63 @@
   if (usage) {
     placeUsage(null);
     if (narrow.addEventListener) narrow.addEventListener('change', function () { placeUsage(null); });
+  }
+
+  /* ---------- screenshots: open full size over the page; Esc, a click or × puts it away ---------- */
+  var shots = Array.prototype.slice.call(document.querySelectorAll('.shot a[href]'));
+  if (shots.length && window.HTMLDialogElement) {
+    var viewer = document.createElement('dialog');
+    viewer.className = 'viewer';
+    viewer.setAttribute('aria-label', 'Screenshot at full size');
+    viewer.innerHTML = '<button class="viewer__close" type="button" aria-label="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>' +
+      '<img class="viewer__img" alt=""><p class="viewer__cap"></p>';
+    document.body.appendChild(viewer);
+    var big = viewer.querySelector('.viewer__img');
+    var cap = viewer.querySelector('.viewer__cap');
+
+    shots.forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // open in new tab still works
+        e.preventDefault();
+        var thumb = a.querySelector('img');
+        var text = a.closest('figure') && a.closest('figure').querySelector('figcaption');
+        big.src = a.href;
+        big.alt = thumb ? thumb.alt : '';
+        cap.textContent = text ? text.textContent : '';
+        viewer.showModal(); // a modal dialog closes itself on Esc and hands focus back to the link
+      });
+    });
+
+    viewer.addEventListener('click', function () { viewer.close(); });
+  }
+
+  /* ---------- freelance form: send in the background and say so on the page ----------
+     Without scripts it still posts to Web3Forms, which emails it to Karl. */
+  var brief = document.getElementById('brief');
+  if (brief && window.fetch && window.FormData) {
+    var status = brief.querySelector('.brief__status');
+    var send = brief.querySelector('.brief__send');
+    var say = function (text, kind) { status.textContent = text; status.className = 'brief__status' + (kind ? ' is-' + kind : ''); };
+
+    brief.addEventListener('submit', function (e) {
+      e.preventDefault();
+      send.disabled = true;
+      say('Sending…');
+      // give up after 20 seconds rather than leave "Sending…" on screen
+      var stop = window.AbortController ? new AbortController() : null;
+      var timer = stop && window.setTimeout(function () { stop.abort(); }, 20000);
+      fetch(brief.action, { method: 'POST', body: new FormData(brief), headers: { Accept: 'application/json' }, signal: stop ? stop.signal : undefined })
+        .then(function (r) { return r.json(); })
+        .then(function (data) {
+          if (String(data.success) !== 'true') throw new Error(data.message || 'not sent');
+          brief.reset();
+          say('Thanks, your message is on its way. I’ll reply by email.', 'ok');
+        })
+        .catch(function () {
+          say('That didn’t send. Please email me at karl.andraos05@gmail.com instead.', 'error');
+        })
+        .then(function () { window.clearTimeout(timer); send.disabled = false; });
+    });
   }
 
   /* ---------- the time in Mansourieh ---------- */
